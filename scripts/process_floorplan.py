@@ -150,7 +150,9 @@ def save_high_res_output(img, output_path, dpi=300):
     Save the processed floorplan as a high-resolution image.
     """
     # Ensure output directory exists
-    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    output_dir = os.path.dirname(output_path)
+    if output_dir:
+        os.makedirs(output_dir, exist_ok=True)
     
     # Save as PNG with high quality
     img.save(output_path, 'PNG', dpi=(dpi, dpi), optimize=False)

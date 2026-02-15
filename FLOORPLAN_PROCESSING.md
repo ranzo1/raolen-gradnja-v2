@@ -6,12 +6,9 @@ This guide explains how to process the architectural drawing to create a product
 
 ### Step 1: Place the Source Image
 
-Save your source architectural drawing (the one with the red outline marking apartment C71-C77) to:
-```
-/home/runner/work/raolen-gradnja-v2/raolen-gradnja-v2/source-floorplan.png
-```
+Save your source architectural drawing (the one with the red outline marking apartment C71-C77) as `source-floorplan.png` in the project root directory.
 
-Or any location of your choice.
+You can also place it in any location of your choice and specify the path in Step 2.
 
 ### Step 2: Run the Processing Script
 
