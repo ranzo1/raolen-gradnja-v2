@@ -79,3 +79,7 @@ node_modules/@storybook
 
 # Temporary files
 /tmp
+
+# Source floorplan images (sensitive architectural data)
+source-floorplan.*
+**/source-floorplan.*
